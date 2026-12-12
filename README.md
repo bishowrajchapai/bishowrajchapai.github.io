@@ -1,4 +1,4 @@
-# Bishowraj Chapai — Portfolio Website
+# Bishowraj Chapai - Portfolio Website
 
 A responsive personal portfolio with an editorial, engineering-notebook visual direction. Built with plain HTML, CSS and JavaScript.
 
